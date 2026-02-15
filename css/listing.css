@@ -1,0 +1,495 @@
+/* =========================================
+   1. RESET & GLOBAL
+========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #F5F7FA;
+    color: #1C1C1C;
+    line-height: 1.5;
+}
+
+a { text-decoration: none; }
+
+/* =========================================
+   2. CONTAINER LAYOUT
+========================================= */
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+    margin-top: 0px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 25px;
+}
+
+/* =========================================
+   3. HEADER
+========================================= */
+.header {
+    background: #fff;
+    border-bottom: 1px solid #E3E8EE;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 38px;
+}
+
+/* SEARCH */
+.search {
+    display: flex;
+    width: 580px;
+    border: 2px solid #0D6EFD;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.search input {
+    flex: 1;
+    border: none;
+    padding: 12px;
+    outline: none;
+    font-size: 14px;
+}
+
+.search select {
+    border: none;
+    border-left: 1px solid #E3E8EE;
+    padding: 0 12px;
+    background: #fff;
+}
+
+.search button {
+    background: #0D6EFD;
+    color: #fff;
+    border: none;
+    padding: 0 24px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* ACTIONS */
+.actions {
+    display: flex;
+    gap: 28px;
+}
+
+.action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 13px;
+    color: #6C757D;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.action:hover {
+    color: #0D6EFD;
+}
+
+.action i {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:white;
+border-bottom:1px solid #ddd;
+}
+
+.nav-container{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+padding:12px 0;
+}
+
+.nav-left{
+display:flex;
+gap:30px;
+align-items:center;
+}
+
+.nav-left ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+.nav-right{
+display:flex;
+gap:20px;
+}
+
+/* =========================================
+   5. PROFESSIONAL BREADCRUMBS
+========================================= */
+.breadcrumbs-nav {
+     color: #8B96A5;
+     /* background: #fff; */
+    border-bottom: 1px solid #E3E8EE;
+    font-size: 14px;
+}
+
+.breadcrumbs-nav .container {
+    display: block;
+    padding: 20px 20px;
+    margin: auto;
+}
+
+.breadcrumbs-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    color: #8B96A5;
+}
+
+.breadcrumbs-nav li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.breadcrumbs-nav i {
+    font-size: 10px;
+    color: #BDC3C7;
+}
+
+/* =========================================
+   6. SIDEBAR
+========================================= */
+.sidebar {
+     color: #8B96A5;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #E3E8EE;
+    height: fit-content;
+}
+
+.sidebar h3 {
+    font-size: 15px;
+    margin: 20px 0 12px;
+    font-weight: 600;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin: 8px 0;
+    font-size: 14px;
+    color: #505050;
+    cursor: pointer;
+}
+
+.sidebar li:hover {
+    color: #0D6EFD;
+}
+
+.sidebar .active {
+    font-weight: 600;
+    color: #0D6EFD;
+}
+
+.sidebar label {
+    display: block;
+    font-size: 14px;
+    margin: 8px 0;
+    color: #505050;
+    cursor: pointer;
+}
+
+.see {
+    color: #0D6EFD;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* =========================================
+   7. MAIN CONTENT
+========================================= */
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* TOPBAR */
+.topbar {
+    background: #fff;
+    padding: 16px 20px;
+    border-radius: 10px;
+    border: 1px solid #E3E8EE;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-controls {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    font-size: 14px;
+}
+
+/* FILTER TAGS */
+.filters {
+    background: #fff;
+    padding: 15px 20px;
+    border-radius: 10px;
+    border: 1px solid #E3E8EE;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filters span {
+    background: #E7F1FF;
+    color: #0D6EFD;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.filters a {
+    color: #0D6EFD;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* =========================================
+   8. PRODUCT GRID
+========================================= */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #E3E8EE;
+    padding: 18px;
+    position: relative;
+    transition: 0.25s ease;
+}
+
+.card:hover {
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    transform: translateY(-4px);
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    margin-bottom: 14px;
+}
+
+.card h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.card h4 span {
+    font-size: 14px;
+    color: #8B96A5;
+    text-decoration: line-through;
+    margin-left: 6px;
+}
+
+.rating {
+    color: #FF9017;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #505050;
+}
+
+.wish-btn {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #DDE2E7;
+    border-radius: 6px;
+    background: white;
+    color: #0D6EFD;
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 18px;
+}
+
+.wish-btn:hover {
+    background: #f0f6ff;
+    border-color: #0D6EFD;
+}
+
+/* =========================================
+   9. PAGINATION
+========================================= */
+.pagination {
+    background: #fff;
+    border-radius: 10px;
+    border: 1px solid #E3E8EE;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    align-items: center;
+}
+
+.pagination button {
+    border: 1px solid #E3E8EE;
+    background: #fff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.pagination button:hover {
+    background: #F1F3F5;
+}
+
+.pagination .active {
+    background: #0D6EFD;
+    color: #fff;
+    border-color: #0D6EFD;
+}
+
+/* =========================================
+   10. NEWSLETTER & FOOTER
+========================================= */
+.newsletter {
+    background: #EFF2F4;
+    padding: 50px 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.newsletter h4 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.newsletter p {
+    color: #6C757D;
+    margin-bottom: 20px;
+}
+
+.newsletter input {
+    padding: 12px;
+    width: 300px;
+    border: 1px solid #DDE2E7;
+    border-radius: 8px;
+}
+
+.newsletter button {
+    background: #0D6EFD;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-left: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.site-footer {
+    background: white;
+    padding-top: 45px;
+    border-top: 1px solid #E3E8EE;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 45px;
+    flex-wrap: wrap;
+}
+
+.footer-column h3 {
+    font-size: 16px;
+    color: #1C1C1C;
+    margin-bottom: 22px;
+}
+
+.footer-column ul {
+    list-style: none;
+    color: #8B96A5;
+    line-height: 2.3;
+    font-size: 14px;
+}
+
+.brand-desc {
+    color: #505050;
+    font-size: 15px;
+    max-width: 260px;
+    margin: 15px 0 22px;
+}
+
+.social-icons a {
+    color: #BDC3C7;
+    font-size: 22px;
+    margin-right: 18px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.social-icons a:hover {
+    color: #0D6EFD;
+}
+
+.app-buttons img {
+    display: block;
+    height: 38px;
+    margin-bottom: 12px;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    background: #EFF2F4;
+    padding: 22px 0;
+    border-top: 1px solid #DDE2E7;
+}
+
+.bottom-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #606060;
+}
